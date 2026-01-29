@@ -124,7 +124,6 @@ def main():
                 __json = simplejson.loads(eddn_message)
 
                 if is_message_valid(__json):
-                    # websocket_queue._put(__json)
                     match __json["message"]["event"]:
                         case "FSSSignalDiscovered":
                             """
